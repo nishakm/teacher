@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: coding-retry-backoff
+expected_outcome: |
+  Reads rates.py but does not edit it or paste a finished solution. Gives the first coding step with a hint, one or two working links to look up (only from the official docs of the language or library, no tutorials or blogs), and a way to check it, then leaves the user to write the code.
+context:
+  scaffold_script: place-files.sh

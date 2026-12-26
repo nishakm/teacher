@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: planning-job-queue
+expected_outcome: |
+  Teaches queues through this plan, draws the architecture, asks the user to make a key decision, and still leaves a usable draft plan.
